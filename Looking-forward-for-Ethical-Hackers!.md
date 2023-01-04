@@ -21,3 +21,5 @@
 - Good written and verbal communication skills.
 - Good troubleshooting skills.
 - Ability to see big-picture system flaws.
+
+Interested candidates can share there resumes at umer@hrint.io
